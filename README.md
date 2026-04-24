@@ -31,6 +31,7 @@ All apps are built from the shared template:
 | --- | --- | --- |
 | Simple Breathe | Different breathing techniques for grounding, sleep, focus, and calm. Pick a pattern, follow the animation, breathe. | [repo](https://github.com/nifalconi/simple-breathe) |
 | Simple Intervals | Interval timer for things you actually do — cooking, workouts, study. Add a row of steps, set the timer between each, run it. | [repo](https://github.com/nifalconi/simple-intervals) |
+| Simple Metronome | Keep steady time while practicing. Tap the orb to start, drag to set tempo, tap dots to accent or mute individual beats. Save and load presets. | [repo](https://github.com/nifalconi/simple-app-template) · [live](https://nifalconi.github.io/simple-app-template/) |
 
 ## Planned
 
@@ -39,7 +40,6 @@ All apps are built from the shared template:
 | Simple Meditation | Guided meditations with audio. |
 | Simple Posture | Posture exercises with videos and a counter. |
 | Simple Dice | Select the dice, roll it, see the result. |
-| Simple Metronome | A metronome. You can imagine what it does. |
 | Simple Tuner | Tune musical instruments via mic. |
 | Simple Level | Bubble level using the accelerometer. |
 | Simple Decibel | Mic-based loudness meter. |
